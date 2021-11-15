@@ -14,14 +14,14 @@ Implementar un nuevo sistema móvil que integre, centralice y visualice la infor
 
 # Requerimientos Generales 
 
-* Frutas
-  * Manzanas
-  * Naranjas
-  * Uvas
-* Lácteos
-  * Leche
-  * Queso
-  * kaka
+*### Validaciones
+*### Posibilidad de crear cuenta.
+*### Acceder perfil de la cuenta.
+*### Menú principal con las opciones principales (Reservar, Buscar, Multimedia, Ayuda y contacto)
+*### Búsqueda de Documentos por nombre, autor y disponibilidad
+*### Reserva de documentos y/o libros por medio de formularios
+*### Multimedia acerca de la Asamblea legislativa plurinacional
+*### Sección de ayuda y contacto
 ***
 
 # Usuarios
