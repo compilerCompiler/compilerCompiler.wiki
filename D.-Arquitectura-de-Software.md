@@ -9,11 +9,11 @@
 
 # Arquitectura de Front-End
 ## Diagrama
-## Tecnología
+## Tecnologías
 
 ***
 # Arquitectura de Back-End
 ## Diagrama
-## Tecnología
+## Tecnologías
 
 ***
