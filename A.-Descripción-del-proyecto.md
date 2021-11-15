@@ -9,6 +9,7 @@ Hoy en día legisladores y ciudadanos buscan información a través de las nueva
 
 # Objetivo del proyecto 
 
+Implementar un nuevo sistema móvil que integre, centralice y visualice la información almacenada de los sistemas actualmente existentes en la Biblioteca y Archivo Histórico de la Asamblea Legislativa Plurinacional, garantizando la correcta visualización de dicho sistema en distintos dispositivos tales como tabletas y celulares (contenido adaptativo),a fin de proveer información a los legisladores y la ciudadanía en general. 
 ***
 
 # Requerimientos Generales 
