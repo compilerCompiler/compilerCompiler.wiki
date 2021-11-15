@@ -1,6 +1,5 @@
 # Introducción 
 
-***
 La Vicepresidencia del Estado a través de la **Biblioteca y Archivo Histórico de la Asamblea Legislativa Plurinacional**, entre una de sus funciones principales se encuentra, el servicio de información bibliográfica, hemerográfica y legislativa histórica.
 
 Garantizar la custodia, conservación y acceso de la memoria oficial del Archivo Histórico quien concentra la información de las dos cámaras legislativas es una prioridad que la Biblioteca y Archivo Histórico viene impulsando políticas para el acceso a la información legislativa histórica, para ello se genera la necesidad de que los servicios de información otorgados por la Biblioteca, la Hemeroteca y el Archivo Histórico a los legisladores y ciudadanos en general cuenten con herramientas de trabajo modernas y acorde a las realidades tecnológicas.
