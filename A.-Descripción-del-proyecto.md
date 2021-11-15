@@ -14,8 +14,8 @@ Implementar un nuevo sistema móvil que integre, centralice y visualice la infor
 
 # Requerimientos Generales 
 
-#### * Validaciones
-#### * Posibilidad de crear cuenta.
+#### 1. Validaciones
+#### 2. Posibilidad de crear cuenta.
 #### * Acceder perfil de la cuenta.
 #### * Menú principal con las opciones principales (Reservar, Buscar, Multimedia, Ayuda y contacto)
 #### * Búsqueda de Documentos por nombre, autor y disponibilidad
