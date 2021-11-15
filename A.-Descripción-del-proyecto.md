@@ -13,7 +13,7 @@ Implementar un nuevo sistema móvil que integre, centralice y visualice la infor
 ***
 
 # Requerimientos Generales 
----------------
+
 * Frutas
   * Manzanas
   * Naranjas
@@ -21,6 +21,7 @@ Implementar un nuevo sistema móvil que integre, centralice y visualice la infor
 * Lácteos
   * Leche
   * Queso
+  * kaka
 ***
 
 # Usuarios
