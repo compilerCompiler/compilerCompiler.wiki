@@ -14,14 +14,14 @@ Implementar un nuevo sistema móvil que integre, centralice y visualice la infor
 
 # Requerimientos Generales 
 
-* **Validaciones** :Posibilidad de crear tu cuenta, o en el caso de que ya haya una cuenta previamente creada, poder acceder a ella de manera facil y rápida, siendo así verificadas las credenciales
+* **Validaciones** :Posibilidad de crear tu cuenta, o en el caso de que ya haya una cuenta previamente creada, poder acceder a ella de manera fácil y rápida, siendo así verificadas las credenciales
 * **Posibilidad de crear cuenta**
 * **Acceder perfil de la cuenta**
-* **Menú principal con las opciones principales (Reservar, Buscar, Multimedia, Ayuda y contacto)**
-* **Búsqueda de Documentos por nombre, autor y disponibilidad**
-* **Reserva de documentos y/o libros por medio de formularios**
-* **Multimedia acerca de la Asamblea legislativa plurinacional**
-* **Sección de ayuda y contacto**
+* **Menú central con las opciones principales (Reservar, Buscar, Multimedia, Ayuda y contacto)** : Siendo esta una interfaz amigable y fácil de utilizar con imágenes del establecimiento estatal, el usuario podrá elegir entre estas 4 funciones principales del sistema, lo que posteriormente le redirigirá a la pantalla elegida
+* **Búsqueda de Documentos por nombre, autor y disponibilidad** : La aplicación tiene la función de poder filtrar de la base de datos, todos los documentos de la *Biblioteca y Archivo Histórico de la Asamblea Legislativa Plurinacional*, lo que facilita la búsqueda tanto por nombre, autor y disponibilidad del documento necesitado.
+* **Reserva de documentos y/o libros por medio de formularios** : El sistema posee la capacidad de reservar los documentos requeridos para que los ejemplares que el usuario quiera poseer y tenga la seguridad que ningún otro usuario reservara el mismo documento. Esta reserva será mediante el llenado de un formulario con los datos del usuario y la fecha que requiere el libro.
+* **Multimedia acerca de la Asamblea legislativa plurinacional** : La multimedia se basara en videos que la misma Asamblea legislativa plurinacional proporcione, que son en base a la publicidad de esta misma entidad, por lo que será una interfaz llena de archivos multimedia promocionando las novedades que ofrezca esta institución
+* **Sección de ayuda y contacto** : Esta sección de la aplicación será para contacto con la institución por si existe alguna sugerencia o recomendación, y también una explicación sobre el funcionamiento del sistema.
 ***
 
 # Usuarios
