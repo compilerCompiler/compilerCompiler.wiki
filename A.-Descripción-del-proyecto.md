@@ -13,6 +13,7 @@ Implementar un nuevo sistema móvil que integre, centralice y visualice la infor
 ***
 
 # Requerimientos Generales 
+  ## Requerimientos funcionales
 
 * **Validaciones** :Posibilidad de crear tu cuenta, o en el caso de que ya haya una cuenta previamente creada, poder acceder a ella de manera fácil y rápida, siendo así verificadas las credenciales
 * **Posibilidad de crear cuenta**
@@ -23,5 +24,6 @@ Implementar un nuevo sistema móvil que integre, centralice y visualice la infor
 * **Multimedia acerca de la Asamblea legislativa plurinacional** : La multimedia se basara en videos que la misma Asamblea legislativa plurinacional proporcione, que son en base a la publicidad de esta misma entidad, por lo que será una interfaz llena de archivos multimedia promocionando las novedades que ofrezca esta institución
 * **Sección de ayuda y contacto** : Esta sección de la aplicación será para contacto con la institución por si existe alguna sugerencia o recomendación, y también una explicación sobre el funcionamiento del sistema.
 ***
+  ## Requerimientos No funcionales
 
 # Usuarios
