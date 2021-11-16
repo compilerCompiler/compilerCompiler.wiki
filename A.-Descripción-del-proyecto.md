@@ -25,14 +25,13 @@ Implementar un nuevo sistema móvil que integre, centralice y visualice la infor
 * **Sección de ayuda y contacto** : Esta sección de la aplicación será para contacto con la institución por si existe alguna sugerencia o recomendación, y también una explicación sobre el funcionamiento del sistema.
 ***
   ## Requerimientos No funcionales
-* **Usabilidad.** Ingreso rápido de datos, facilidad de uso, modo de operación homogénea y acciones en caso de error.
-Interfaz de usuario.
-* **Rendimiento.** Concurrencia de usuario.
-Soporte. Navegador web soportados, sistemas operativos soportados y facilidad de configuración.
-* **Flexibilidad.** Configuración del sistema.
-* **Seguridad.** Acceso al sistema, administración por roles y confidencialidad del sistema.
-* **Consideraciones de diseño.** Autenticación única de usuario, arquitectura, validación, integración con dispositivos móviles, servidores y lenguaje de programación.
-* **Documentación del sistema.** Manual técnico de base de datos, manual de usuario, manual de administración y capacitación de usuarios.
+* **Perfil e interacción de usuario.**
+* **Usabilidad.** Datos sencillos para el usuario, facilidad de uso e interfaz amigable.
+* **Rendimiento.** Concurrencia de usuarios sin problemas.
+* **Soporte.** Facilidad de acceso, de configuración y portabilidad.
+* **Seguridad.** Acceso al sistema, seguridad de usuario privado y confidencialidad del sistema.
+* **Especificaciones de diseño.** Autenticación única de usuario, arquitectura, validaciones, integración con dispositivos móviles, servidores y lenguaje de programación.
+* **Información** Especificaciones de documentación propia de la asamblea.
 ***
 
 # Usuarios
