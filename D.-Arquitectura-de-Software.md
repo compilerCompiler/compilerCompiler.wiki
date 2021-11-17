@@ -28,7 +28,7 @@ La arquitectura que usaremos en este sistema es basada en capas, se enfoca en la
 
 
 
-### Servicios 
+### Tecnologías 
  + NodeJS
  + XML
  + Youtube API
@@ -45,7 +45,7 @@ La arquitectura que usaremos en este sistema es basada en capas, se enfoca en la
 
 
 
-### Servicios
+### Tecnologías 
  + Kotlin
  + Android Libraries
  + NodeRed
