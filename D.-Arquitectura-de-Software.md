@@ -20,8 +20,12 @@ La arquitectura que usaremos en este sistema es basada en capas, se enfoca en la
  <p align="center">
     <img src="https://github.com/lucky1523/Photos/blob/dcf4b8cd1aecba8c900d83ba02a4479de9fa2182/Diagrama-Front-end.drawio.png" />
  </p>
-## Tecnologías
-
+***
+###  Servicios 
+ + NodeJS
+ + XML
+ + NodeRed
+ + Youtube API
 ***
 # Arquitectura de Back-End
 ## Diagrama
