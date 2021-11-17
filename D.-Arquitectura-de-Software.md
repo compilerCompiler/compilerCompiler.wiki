@@ -5,6 +5,7 @@ Los siguientes diagramas darán una explicación a las tecnologías encargadas d
 ***
 
 # Arquitectura General
+La arquitectura que usaremos en este sistema es basada en capas, se enfoca en la repartición de  responsabilidades de forma jerárquica, ejecutando asi una forma efectiva de distribución de trabajos dentro la app. El rol indica el modo y tipo de interacción con otras capas; en nuestro caso hay tres capas: Capa de presentación, servicios y datos.
 ## Diagrama
 </br>
  <p align="center">
