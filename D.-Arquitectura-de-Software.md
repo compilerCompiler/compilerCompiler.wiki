@@ -1,5 +1,5 @@
 # Introducción
-
+Todo proyecto enfocado al desarrollo de software debe tener una estructura bien definida, es decir, que su *Arquitectura de software* debe describir de manera detallada, los pasos que este siguió y de que manera se organizo para su creación.
 ***
 
 # Arquitectura General
