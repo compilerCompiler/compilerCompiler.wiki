@@ -21,7 +21,7 @@ La arquitectura que usaremos en este sistema es basada en capas, se enfoca en la
 ## Diagrama
 </br>
  <p align="center">
-    <img src="https://github.com/lucky1523/Photos/blob/dcf4b8cd1aecba8c900d83ba02a4479de9fa2182/Diagrama-Front-end.drawio.png" />
+    <img src="https://github.com/lucky1523/Photos/blob/56ac5880e5e028a081865e72cbcace6688b0e1bd/Diagrama-Front-end.drawio.png" />
  </p>
 
 
@@ -31,7 +31,6 @@ La arquitectura que usaremos en este sistema es basada en capas, se enfoca en la
 ### Servicios 
  + NodeJS
  + XML
- + NodeRed
  + Youtube API
 ***
 # Arquitectura de Back-End
