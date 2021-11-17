@@ -33,6 +33,17 @@ La arquitectura que usaremos en este sistema es basada en capas, se enfoca en la
 ***
 # Arquitectura de Back-End
 ## Diagrama
-## Tecnologías
+</br>
+ <p align="center">
+    <img src="https://github.com/lucky1523/Photos/blob/56ac5880e5e028a081865e72cbcace6688b0e1bd/Back-end.drawio.png" />
+ </p>
+
+
+
+### Servicios
+ + Kotlin
+ + Android Libraries
+ + NodeRed
+
 
 ***
