@@ -15,6 +15,9 @@ La arquitectura que usaremos en este sistema es basada en capas, se enfoca en la
 ***
 
 # Arquitectura de Front-End
+*Front End es la parte de la aplicación que interactúa con los usuarios, es como el lado del cliente. Básicamente es todo lo que vemos en la pantalla cuando accedemos a un sitio web o aplicación: tipos de letra, colores, adaptación para distintas pantallas(RWD), los efectos del ratón, teclado, movimientos, desplazamientos, efectos visuales y otros elementos que permiten navegar dentro de la app. Este conjunto crea la experiencia del usuario*
+
+
 ## Diagrama
 </br>
  <p align="center">
@@ -32,6 +35,9 @@ La arquitectura que usaremos en este sistema es basada en capas, se enfoca en la
  + Youtube API
 ***
 # Arquitectura de Back-End
+*Cuando nos referimos de “Back end” nos referimos al interior de las aplicaciones que viven en el servidor y al que a menudo se le denomina “el lado del servidor”. El back end de la app consiste en un servidor, una aplicación y una base de datos. Se toman los datos, se procesa la información y se envía al usuario.*
+
+
 ## Diagrama
 </br>
  <p align="center">
