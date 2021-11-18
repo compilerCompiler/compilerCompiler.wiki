@@ -35,3 +35,6 @@ Implementar un nuevo sistema móvil que integre, centralice y visualice la infor
 ***
 
 # Usuarios
+
+* **Usuario Administrador.** Tiene todas las funciones de un usuarios regular y también puede administrar a los demás usuarios, es decir, agregar, eliminar y obtener sus datos .
+* **Usuario Regular.** Puede acceder a las funcionalidades de la aplicación, como son buscar, reservar, ver los archivos multimedia e ingresar al apartado de ayuda y contacto.
