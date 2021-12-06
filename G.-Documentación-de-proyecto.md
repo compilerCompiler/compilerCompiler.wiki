@@ -1,7 +1,7 @@
 ## Diagrama de secuencia 1
 </br>
  <p align="center">
-    <img src="https://github.com/lucky1523/Photos/blob/main/Diagramas%20de%20secuencia%201.jpg" />
+    <img src="https://github.com/lucky1523/Photos/blob/main/Diagramas%20de%20secuencia%201.1.jpg" />
  </p>
 
 **
