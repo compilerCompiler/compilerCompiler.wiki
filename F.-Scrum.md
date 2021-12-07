@@ -50,3 +50,67 @@
 |Título|Size|Estado|
 |------|----|------|
 |Crear la sección de scrum en la wiki|L|In progress|
+
+***
+# Sprint 2
+## Tareas Completadas
+|Título|Size|Estado|
+|------|----|------|
+|Conectar github con el proyecto|S|Done|
+|Creación la pantalla de búsqueda de artículos|M|Done|
+|Creación la pantalla de reserva|XL|Done|
+|Creacion del proyecto en Android Studio|XS|Done|
+|Feature/SplashActivity|XS|Done|
+|Feature/reservationPage|M|Done|
+|Feature/ArticleSearch|M|Done|
+|Creacion de la pantalla de multimedia|M|Done|
+|Creacion de la pantalla de register|M|Done|
+|Crear la seccion de scrum en la Wiki|L|Done|
+|Creacion de la pantalla de splash|M|Done|
+|Creacion de la pantalla de menú principal|M|Done|
+|Creacion de layouts|S|Done|
+|Creacion de branches para distribución de trabajo|S|Done|
+|Creacion de la pantalla de ayuda y soporte|S|Done|
+|Creacion de pagina de login|M|Done|
+|Feature/MenuActivity|M|Done|
+
+## Tareas Arrastradas
+|Título|Size|Estado|
+|------|----|------|
+|Diseñar la conexión de tablas de la base de datos|L|TODO|
+|Feature/Multimedia|L|TODO|
+
+***
+# Sprint 3
+## Tareas Completadas
+|Título|Size|Estado|
+|------|----|------|
+|Creacion del mapa de navegación entre paginas|S|Done|
+|Definicion de la accion de los botones de cada pantalla|M|Done|
+|Instalación de dependencias de Express en VSC|XL|Done|
+|Levantar host local de prueba|XS|Done|
+|Hacer el diagrama relacional|XS|Done|
+|Creación de los servicios primeros servicios REST en NodeJS|M|Done|
+|Realizar el diseño de base de datos en papel|M|Done|
+|Prueba de queries en la DB|M|Done|
+|Creación del script de sql para la DB|M|Done|
+|Usar ViewBinding para las pantallas|L|Done|
+|Corrección de base de datos|M|Done|
+|Renombrar los id's de los elementos visuales|M|Done|
+|Diseñar la conexion de tablas de la base de datos|S|Done|
+|Conexión de los servicios de backend con la aplicación de Android|S|Done|
+|Creacion de la pantalla de ayuda y soporte|S|Done|
+|Creacion de pagina de login|M|Done|
+|Feature/MenuActivity|M|Done|
+
+## Tareas Arrastradas
+|Título|Size|Estado|
+|------|----|------|
+|Diseñar nuestro servicio de backend en Swagger|L|in-progress|
+
+
+
+
+
+
+
