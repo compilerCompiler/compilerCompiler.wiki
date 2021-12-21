@@ -108,8 +108,69 @@
 |------|----|------|
 |Diseñar nuestro servicio de backend en Swagger|L|in-progress|
 
+***
+# Sprint 4
+## Tareas Completadas
+|Título|Size|Estado|
+|------|----|------|
+|Diseñar la conexión de tablas de la base de datos|S|Done|
+|Diseñar nuestro diseño de backend en Swagger|M|Done|
+|Prueba de la demo de la app|XL|Done|
+|Diseño de los diagramas de secuencia|XS|Done|
+|Implementacion del login usuando el backend|XS|Done|
+|Integración de nuevos diagramas en la wiki|M|Done|
+|Implementacion del registro usando el backend|M|Done|
+|Descarga de todos los libros disponibles hacia la aplicacion|M|Done|
+|Actualizacion de layouts según backend|M|Done|
+|Crear la conexión de la pantalla multimedia con videos|L|Done|
+|Pantalla de administración de usuarios para el usuario Admin|M|Done|
+|Creación del primer unit test en Android|M|Done|
+|Diseñar la conexión de tablas de la base de datos|S|Done|
+
+## Tareas Arrastradas
+|Título|Size|Estado|
+|------|----|------|
+|Realizar el reporte de usuarios registrados de la App|L|in-progress|
+|Pantalla de administración de usuarios para el usuario Admin|M|TODO|
+|Crear la conexión de la pantalla multimedia con videos|L|in-progress|
+|Creación del primer unit test en Android |M|in-progress|
+
+***
+# Sprint 5
+## Tareas Completadas
+|Título|Size|Estado|
+|------|----|------|
+|Completar los casos de usos en la aplicación|S|Done|
+|Crear la conexión de la pantalla multimedia con videos|M|Done|
+|Crear la conexión de la pantalla multimedia con videos|XL|Done|
+|Comienzo con Github Actions|XS|Done|
+|Pantalla de administración de usuarios para el usuario Admin.|XS|Done|
+|Creación del primer unit test en Android|M|Done|
+|Empleo y diseño de la libreria Junit en Android|M|Done|
+
+## Tareas Arrastradas
+|Título|Size|Estado|
+|------|----|------|
+|Realizar el reporte de usuarios registrados de la App|L|in-progress|
+
+***
+# Sprint 6
+## Tareas Completadas
+|Título|Size|Estado|
+|------|----|------|
+|Generación de la apk mediante github actions|S|Done|
+|Reporte con Android Plot|M|Done|
+|Empleo y diseño de la libreria Junit en Android|XL|Done|
+|Subir la base de datos a un servidor|XS|Done|
+|Realizar el reporte de usuarios registrados de la App|XS|Done|
+|Creación de tablas en el servidor publico|M|Done|
 
 
+## Tareas Arrastradas
+|Título|Size|Estado|
+|------|----|------|
+|Creacion de las diapositivas|L|in-progress|
+|Subir el servidor a la red|M|TODO|
 
 
 
